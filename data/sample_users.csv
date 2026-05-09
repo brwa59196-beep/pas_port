@@ -1,0 +1,4 @@
+id,name,role,company,email,status
+u1,Arman Demo,Клиент,Ararat Import LLC,client.demo@example.com,Активен
+u2,Mane Operator,Операционный менеджер,APAVEN Demo,ops.demo@pas-port.local,Активен
+u3,Narek Admin,Администратор,APAVEN Demo,admin.demo@pas-port.local,На проверке

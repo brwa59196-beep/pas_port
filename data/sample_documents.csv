@@ -1,0 +1,6 @@
+id,name,container,type,status,owner,updatedAt,score,errorReason
+d1,Invoice INV-2026-041,MSCU4389129,Инвойс,Проверен,Ararat Import LLC,2026-05-07,98,
+d2,Packing List PL-118,TCLU1029389,Packing List,Нужна правка,Caucasus Trade Group,2026-05-08,64,Не хватает веса брутто по двум позициям
+d3,Bill of Lading BL-9031,MAEU7751206,Bill of Lading,На проверке,Yerevan Retail Logistics,2026-05-06,82,Ожидает сверки маршрута
+d4,Customs Declaration CD-772,ZIMU5512842,Декларация,Проверен,Armenia Food Logistics,2026-05-09,100,
+d5,Transit Permit TP-204,HLCU6601840,Транзитный документ,Запрошена замена,Global Cargo AM,2026-05-09,50,Клиенту отправлен запрос на новый файл

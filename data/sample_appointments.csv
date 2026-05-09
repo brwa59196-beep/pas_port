@@ -1,0 +1,5 @@
+id,gate,time,date,container,driver,status
+a1,G-02,10:30,2026-05-15,MSCU4389129,Demo Driver 01,Подтвержден
+a2,G-01,16:00,2026-05-10,ZIMU5512842,Demo Driver 02,Ожидает прибытия
+a3,G-04,14:00,2026-05-19,MAEU7751206,Demo Driver 03,Требует пропуск
+a4,G-03,09:00,2026-05-17,HLCU6601840,Demo Driver 04,Ручная проверка

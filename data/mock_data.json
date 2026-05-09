@@ -1,0 +1,235 @@
+{
+  "companies": [
+    {
+      "id": "c1",
+      "name": "Ararat Import LLC",
+      "inn": "AM-DEMO-001",
+      "segment": "Enterprise",
+      "manager": "Ani Grigoryan",
+      "risk": "Низкий",
+      "containers": 18,
+      "monthlySpend": 52000
+    },
+    {
+      "id": "c2",
+      "name": "Caucasus Trade Group",
+      "inn": "AM-DEMO-002",
+      "segment": "Mid-market",
+      "manager": "Gor Sargsyan",
+      "risk": "Средний",
+      "containers": 11,
+      "monthlySpend": 31800
+    },
+    {
+      "id": "c3",
+      "name": "Yerevan Retail Logistics",
+      "inn": "AM-DEMO-003",
+      "segment": "Retail",
+      "manager": "Mariam Hakobyan",
+      "risk": "Низкий",
+      "containers": 7,
+      "monthlySpend": 21400
+    },
+    {
+      "id": "c4",
+      "name": "Armenia Food Logistics",
+      "inn": "AM-DEMO-004",
+      "segment": "Food",
+      "manager": "David Petrosyan",
+      "risk": "Средний",
+      "containers": 9,
+      "monthlySpend": 28600
+    },
+    {
+      "id": "c5",
+      "name": "Global Cargo AM",
+      "inn": "AM-DEMO-005",
+      "segment": "SMB",
+      "manager": "Lilit Avetisyan",
+      "risk": "Высокий",
+      "containers": 5,
+      "monthlySpend": 14200
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Arman Demo",
+      "role": "Клиент",
+      "company": "Ararat Import LLC",
+      "email": "client.demo@example.com",
+      "status": "Активен"
+    },
+    {
+      "id": "u2",
+      "name": "Mane Operator",
+      "role": "Операционный менеджер",
+      "company": "APAVEN Demo",
+      "email": "ops.demo@pas-port.local",
+      "status": "Активен"
+    },
+    {
+      "id": "u3",
+      "name": "Narek Admin",
+      "role": "Администратор",
+      "company": "APAVEN Demo",
+      "email": "admin.demo@pas-port.local",
+      "status": "На проверке"
+    }
+  ],
+  "containers": [
+    {
+      "id": "MSCU4389129",
+      "company": "Ararat Import LLC",
+      "route": "Shanghai → Poti → Yerevan",
+      "eta": "2026-05-14",
+      "status": "В пути",
+      "progress": 68,
+      "slot": "2026-05-15 10:30",
+      "documentsReady": 86
+    },
+    {
+      "id": "TCLU1029389",
+      "company": "Caucasus Trade Group",
+      "route": "Ningbo → Poti → Yerevan",
+      "eta": "2026-05-11",
+      "status": "Требует документы",
+      "progress": 42,
+      "slot": "Не назначен",
+      "documentsReady": 55
+    },
+    {
+      "id": "MAEU7751206",
+      "company": "Yerevan Retail Logistics",
+      "route": "Hamburg → Poti → Yerevan",
+      "eta": "2026-05-18",
+      "status": "На досмотре",
+      "progress": 74,
+      "slot": "2026-05-19 14:00",
+      "documentsReady": 91
+    },
+    {
+      "id": "ZIMU5512842",
+      "company": "Armenia Food Logistics",
+      "route": "Novorossiysk → Yerevan",
+      "eta": "2026-05-10",
+      "status": "Готов к выдаче",
+      "progress": 96,
+      "slot": "2026-05-10 16:00",
+      "documentsReady": 100
+    },
+    {
+      "id": "HLCU6601840",
+      "company": "Global Cargo AM",
+      "route": "Tbilisi → Yerevan",
+      "eta": "2026-05-16",
+      "status": "В пути",
+      "progress": 58,
+      "slot": "2026-05-17 09:00",
+      "documentsReady": 72
+    }
+  ],
+  "documents": [
+    {
+      "id": "d1",
+      "name": "Invoice INV-2026-041",
+      "container": "MSCU4389129",
+      "type": "Инвойс",
+      "status": "Проверен",
+      "owner": "Ararat Import LLC",
+      "updatedAt": "2026-05-07",
+      "score": 98,
+      "errorReason": ""
+    },
+    {
+      "id": "d2",
+      "name": "Packing List PL-118",
+      "container": "TCLU1029389",
+      "type": "Packing List",
+      "status": "Нужна правка",
+      "owner": "Caucasus Trade Group",
+      "updatedAt": "2026-05-08",
+      "score": 64,
+      "errorReason": "Не хватает веса брутто по двум позициям"
+    },
+    {
+      "id": "d3",
+      "name": "Bill of Lading BL-9031",
+      "container": "MAEU7751206",
+      "type": "Bill of Lading",
+      "status": "На проверке",
+      "owner": "Yerevan Retail Logistics",
+      "updatedAt": "2026-05-06",
+      "score": 82,
+      "errorReason": "Ожидает сверки маршрута"
+    },
+    {
+      "id": "d4",
+      "name": "Customs Declaration CD-772",
+      "container": "ZIMU5512842",
+      "type": "Декларация",
+      "status": "Проверен",
+      "owner": "Armenia Food Logistics",
+      "updatedAt": "2026-05-09",
+      "score": 100,
+      "errorReason": ""
+    },
+    {
+      "id": "d5",
+      "name": "Transit Permit TP-204",
+      "container": "HLCU6601840",
+      "type": "Транзитный документ",
+      "status": "Запрошена замена",
+      "owner": "Global Cargo AM",
+      "updatedAt": "2026-05-09",
+      "score": 50,
+      "errorReason": "Клиенту отправлен запрос на новый файл"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1",
+      "gate": "G-02",
+      "time": "10:30",
+      "date": "2026-05-15",
+      "container": "MSCU4389129",
+      "driver": "Demo Driver 01",
+      "status": "Подтвержден"
+    },
+    {
+      "id": "a2",
+      "gate": "G-01",
+      "time": "16:00",
+      "date": "2026-05-10",
+      "container": "ZIMU5512842",
+      "driver": "Demo Driver 02",
+      "status": "Ожидает прибытия"
+    },
+    {
+      "id": "a3",
+      "gate": "G-04",
+      "time": "14:00",
+      "date": "2026-05-19",
+      "container": "MAEU7751206",
+      "driver": "Demo Driver 03",
+      "status": "Требует пропуск"
+    },
+    {
+      "id": "a4",
+      "gate": "G-03",
+      "time": "09:00",
+      "date": "2026-05-17",
+      "container": "HLCU6601840",
+      "driver": "Demo Driver 04",
+      "status": "Ручная проверка"
+    }
+  ],
+  "kpis": {
+    "activeContainers": 50,
+    "documentsAutomation": 74,
+    "averageGateTime": 38,
+    "slaCompliance": 93,
+    "monthlySavings": 14500,
+    "riskReduction": 31
+  }
+}

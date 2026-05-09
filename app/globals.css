@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(23, 92, 211, 0.12),
+      transparent 32rem
+    ),
+    linear-gradient(180deg, #f8fafc 0%, #eef5ff 100%);
+  color: #0f172a;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-slate-200/80 bg-white/90 shadow-soft backdrop-blur;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold;
+  }
+
+  .input {
+    @apply rounded-2xl border border-slate-200 bg-white px-4 py-2.5 text-sm outline-none transition focus:border-apaven-blue focus:ring-4 focus:ring-blue-100;
+  }
+
+  .btn-primary {
+    @apply rounded-2xl bg-apaven-blue px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-200 transition hover:bg-blue-700;
+  }
+
+  .btn-secondary {
+    @apply rounded-2xl border border-slate-200 bg-white px-5 py-3 text-sm font-semibold text-slate-700 transition hover:border-apaven-blue hover:text-apaven-blue;
+  }
+}

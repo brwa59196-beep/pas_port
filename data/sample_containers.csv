@@ -1,0 +1,6 @@
+id,company,route,eta,status,progress,slot,documentsReady
+MSCU4389129,Ararat Import LLC,Shanghai → Poti → Yerevan,2026-05-14,В пути,68,2026-05-15 10:30,86
+TCLU1029389,Caucasus Trade Group,Ningbo → Poti → Yerevan,2026-05-11,Требует документы,42,Не назначен,55
+MAEU7751206,Yerevan Retail Logistics,Hamburg → Poti → Yerevan,2026-05-18,На досмотре,74,2026-05-19 14:00,91
+ZIMU5512842,Armenia Food Logistics,Novorossiysk → Yerevan,2026-05-10,Готов к выдаче,96,2026-05-10 16:00,100
+HLCU6601840,Global Cargo AM,Tbilisi → Yerevan,2026-05-16,В пути,58,2026-05-17 09:00,72

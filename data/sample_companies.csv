@@ -1,0 +1,6 @@
+id,name,inn,segment,manager,risk,containers,monthlySpend
+c1,Ararat Import LLC,AM-DEMO-001,Enterprise,Ani Grigoryan,Низкий,18,52000
+c2,Caucasus Trade Group,AM-DEMO-002,Mid-market,Gor Sargsyan,Средний,11,31800
+c3,Yerevan Retail Logistics,AM-DEMO-003,Retail,Mariam Hakobyan,Низкий,7,21400
+c4,Armenia Food Logistics,AM-DEMO-004,Food,David Petrosyan,Средний,9,28600
+c5,Global Cargo AM,AM-DEMO-005,SMB,Lilit Avetisyan,Высокий,5,14200
