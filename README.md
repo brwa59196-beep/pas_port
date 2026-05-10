@@ -12,20 +12,15 @@
 - `/admin` — Admin Panel с local state управлением пользователями.
 - `/demo-flow` — сквозной демо-процесс.
 
-## Запуск
+## Локальная проверка перед deploy
 
 ```bash
 npm install
+npm run build
 npm run dev
 ```
 
-## Проверка production build
-
-```bash
-npm run build
-```
-
-> В текущем контейнере установка зависимостей может зависеть от доступа к npm registry. Если `next` не установлен, build завершится ошибкой `next: not found`.
+После успешной локальной проверки можно merge PR в `main`. Если Vercel подключен к `main`, он увидит сайт после merge и запустит deploy по настройкам проекта.
 
 ## Валюты и курсы
 
@@ -35,18 +30,10 @@ npm run build
 
 Курсы загружаются через открытые публичные API без ключей:
 
-Primary source:
-Frankfurter API — `/api/rates` сначала запрашивает USD → AMD, RUB, EUR, CNY.
+- Frankfurter API — `/api/rates` сначала запрашивает USD → AMD, RUB, EUR, CNY.
+- ExchangeRate-API Open Access — используется как резервный публичный источник.
 
-Fallback source:
-ExchangeRate-API Open Access.
-
-Final fallback:
-локальные demo rates, которые не являются реальными рыночными курсами.
-
-Если оба API недоступны, используются demo fallback rates.
-
-Fallback rates не являются реальными рыночными курсами и используются только как технический запасной вариант.
+Если публичные API недоступны, используются demo fallback rates. Fallback rates не являются реальными рыночными курсами.
 
 API keys не используются и не хранятся в репозитории.
 
